@@ -1,0 +1,20 @@
+{
+  "name": "nearU Landing",
+  "version": "1.0.0",
+  "description": "Landing page immersive 3D pour nearU - Plateforme immobilière locale par swipe et proximité de quartier en Afrique centrale.",
+  "author": "Shane EMBOLLA",
+  "private": true,
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "permissions": [
+    "https://nearu.app*"
+  ],
+  "settings": {
+    "theme": "dark",
+    "primaryColor": "#14B8A6"
+  }
+}
